@@ -1,0 +1,1 @@
+![](https://github.com/alifhaikal/243126-STIW3054-A172-A1/blob/master/Capture.PNG)
